@@ -25,7 +25,7 @@ dependencies {
     // implementation(libs.guava)
 
     // https://mvnrepository.com/artifact/org.glassfish.main.extras/glassfish-embedded-all
-    testImplementation("org.glassfish.main.extras:glassfish-embedded-all:5.1.0")
+    testImplementation("org.glassfish.main.extras:glassfish-embedded-all:8.0.0-M14")
 
     // https://mvnrepository.com/artifact/org.apache.tomcat.embed/tomcat-embed-core
     // implementation("org.apache.tomcat.embed:tomcat-embed-core:7.0.109")
@@ -34,7 +34,7 @@ dependencies {
 // Apply a specific Java toolchain to ease working on different environments.
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(7)
+        languageVersion = JavaLanguageVersion.of(25)
     }
 }
 
